@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+go-producer/vendor/
+
+# Environment
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
+*.exe
+go-producer/producer
+go-producer/producer.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Redis data
+redis_data/
+
